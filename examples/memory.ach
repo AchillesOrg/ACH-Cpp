@@ -1,0 +1,30 @@
+// Automatic memory management by default + optional manual control in ACH-Cpp
+struct Buffer {
+    size: int,
+    value: int
+}
+
+fn main() -> int {
+    // 1. Automatic memory by default (stack values & RAII containers)
+    let count: int = 3;
+    mut items: [int] = [10, 20, 30];
+    items.push(40);
+    print("Automatic array len:", items.len(), "count:", count);
+
+    // 2. Explicit manual memory control when you need it
+    manual {
+        let p = alloc<int>(42);
+        print("Manual int before:", *p);
+        *p = 99;
+        print("Manual int after:", *p);
+        free(p);
+
+        let buf = alloc<Buffer>(Buffer { size: 64, value: 7 });
+        print("Manual struct:", buf->size, buf->value);
+        buf->value = 128;
+        print("Updated manual struct:", buf->value);
+        free(buf);
+    }
+
+    return 0;
+}

@@ -1,0 +1,50 @@
+// Calculator in ACH-Cpp — clean syntax, structs, methods, and automatic memory
+struct Calculator {
+    last: float,
+    ops: int
+}
+
+impl Calculator {
+    fn compute(mut self, a: float, op: string, b: float) -> float {
+        mut result: float = 0.0;
+        if op == "+" {
+            result = a + b;
+        } else if op == "-" {
+            result = a - b;
+        } else if op == "*" {
+            result = a * b;
+        } else if op == "/" {
+            if b == 0.0 {
+                print("Error: division by zero");
+                return 0.0;
+            }
+            result = a / b;
+        } else {
+            print("Unknown operator:", op);
+            return 0.0;
+        }
+        self.last = result;
+        self.ops += 1;
+        return result;
+    }
+}
+
+fn main() -> int {
+    mut calc: Calculator = Calculator { last: 0.0, ops: 0 };
+
+    let r1: float = calc.compute(12.0, "+", 8.0);
+    print("12 + 8 =", r1);
+
+    let r2: float = calc.compute(r1, "*", 3.5);
+    print("20 * 3.5 =", r2);
+
+    let r3: float = calc.compute(r2, "-", 14.0);
+    print("70 - 14 =", r3);
+
+    let r4: float = calc.compute(r3, "/", 7.0);
+    print("56 / 7 =", r4);
+
+    print("Operations performed:", calc.ops);
+    print("Last result:", calc.last);
+    return 0;
+}

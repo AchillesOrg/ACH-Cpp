@@ -1,0 +1,16 @@
+// Hello World in ACH-Cpp
+fn greet(name: string) -> string {
+    return "Hello, " + name + " from ACH-Cpp!";
+}
+
+fn main() -> int {
+    let msg: string = greet("World");
+    print(msg);
+
+    mut total: int = 0;
+    for i in 1..=5 {
+        total += i;
+    }
+    print("Sum 1..=5 =", total);
+    return 0;
+}

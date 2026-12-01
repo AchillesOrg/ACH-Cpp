@@ -1,0 +1,15 @@
+// Recursive and iterative Fibonacci in ACH-Cpp
+fn fib(n: int) -> int {
+    if n <= 1 {
+        return n;
+    }
+    return fib(n - 1) + fib(n - 2);
+}
+
+fn main() -> int {
+    print("Fibonacci sequence (0..10):");
+    for i in 0..10 {
+        print("fib(" + to_string(i) + ") =", fib(i));
+    }
+    return 0;
+}
