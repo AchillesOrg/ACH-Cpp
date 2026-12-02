@@ -22,6 +22,12 @@ No header-file boilerplate, no `.h`/`.cpp` splits — write clean, modern code t
   - `achcpp repl` — Interactive REPL with `:explain` and `:cpp` commands
 - **Zero external dependencies**: Pure C++20 standard library.
 
+## Quick Install
+
+```sh
+curl -fsSL https://hub.mandrusia.tech/AchillesOrg/ACH-Cpp/raw/main/install.sh | sh
+```
+
 ## Quick Start
 
 ```bash
