@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="ACH-Cpp logo" width="72" height="72" />
+
 # ACH-Cpp (`achcpp`)
 
 **ACH-Cpp** is a fast, zero-dependency C++20 implementation of the Achilles C++-inspired programming language (`.ach`).

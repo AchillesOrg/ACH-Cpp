@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ACH-Cpp logo">
+  <g id="backdrop">
+    <rect width="512" height="512" fill="#0A0A0A"/>
+    <path d="M16,16 H496 V496 H16 Z M32,32 V480 H480 V32 Z" fill="#2A2A2A" fill-rule="evenodd"/>
+    <path d="M16,16 H72 V32 H32 V72 H16 Z M496,16 H440 V32 H480 V72 H496 Z M16,496 H72 V480 H32 V440 H16 Z M496,496 H440 V480 H480 V440 H496 Z" fill="#EAEAEA"/>
+  </g>
+  <g id="icon">
+    <!-- Brutalist monolithic A-frame (ACH) -->
+    <path d="M144,96 H208 L288,416 H224 L204,332 H148 L128,416 H64 Z M176,176 L156,276 H196 Z" fill="#EAEAEA" fill-rule="evenodd"/>
+    <!-- Twin identical mechanical crimson ++ crosses -->
+    <path d="M332,120 H372 V164 H416 V204 H372 V248 H332 V204 H288 V164 H332 Z" fill="#F43F5E"/>
+    <path d="M364,280 H404 V324 H448 V364 H404 V408 H364 V364 H320 V324 H364 Z" fill="#F43F5E"/>
+  </g>
+</svg>
